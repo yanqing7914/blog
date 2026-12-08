@@ -1,6 +1,6 @@
 ---
 title: "多 Agent 不是人多力量大：读 AReaL-RSI"
-pubDatetime: 2026-12-03T15:28:56+08:00
+pubDatetime: 2026-12-08T14:01:14+08:00
 category: thought
 draft: false
 tags:
